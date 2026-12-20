@@ -35,7 +35,7 @@ GOOGLE_CREDENTIALS={}
 ]
 ```
 
-3. Use Node.js 18 and Yarn Classic to install the dependencies.
+3. Use Node.js 24 and Yarn Classic to install the dependencies.
 ```
 yarn install --frozen-lockfile
 ```
