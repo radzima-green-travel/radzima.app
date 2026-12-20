@@ -35,11 +35,11 @@ GOOGLE_CREDENTIALS={}
 ]
 ```
 
-3. Install dependencies
+3. Use Node.js 18 and Yarn Classic to install the dependencies.
 ```
-npm i
+yarn install --frozen-lockfile
 ```
-4. Run npm command
+4. Start the development server.
 ```
-npm run dev
+yarn run dev
 ```
